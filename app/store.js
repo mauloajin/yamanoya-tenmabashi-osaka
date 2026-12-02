@@ -1,4 +1,4 @@
-export const name = 'やまのや 天満橋店 ｜omakase sushi izakaya';
+export const name = "やまのや 天満橋店 ｜omakase sushi izakaya";
 export const roman = 'Yamanoya Tenmabashi';
 export const site = 'https://yamanoya-tenmabashi-osaka.vercel.app';
 export const address = '〒540-0008 大阪府大阪市中央区大手前１丁目５−４ 大手前ハイツ 2F';
@@ -27,7 +27,7 @@ export const faq = [
  ['What does the omakase cost?','Yuki costs JPY 6,000, Tsuki JPY 8,000 and Hana JPY 10,000, including tax. Each offers around 14 dishes with different ingredients. An all-you-can-drink option costs an additional JPY 2,300. Check the booking page for current conditions.'],
  ['How can I reserve?','Book through Tabelog or call +81 6-4790-8788. Open Monday–Saturday, 17:00–23:00; closed Sundays and Japanese public holidays. Specific seat requests cannot be guaranteed.']
 ];
-const jaAreas=['やまのや 天満橋店','天満橋','天満橋駅','天満橋駅3番出口','京阪天満橋駅','大手前','大阪市中央区','大阪市','大阪府','大阪'];
+const jaAreas=["やまのや 天満橋店 ｜omakase sushi izakaya",'天満橋','天満橋駅','天満橋駅3番出口','京阪天満橋駅','大手前','大阪市中央区','大阪市','大阪府','大阪'];
 const jaTerms=['鮨居酒屋','寿司','握り鮨','赤酢の鮨','おまかせ鮨','雪コース','月コース','花コース','お造り','鮪ミルフィーユ鮨','かに玉鮨','手巻きドック','煮穴子','海老チリ','だし巻','日本酒','焼酎','夕食','ネット予約','営業時間','アクセス'];
 const enAreas=['Yamanoya Tenmabashi','Tenmabashi','Tenmabashi Station','Tenmabashi Exit 3','Keihan Tenmabashi','Otemae','Chuo Ward Osaka','Osaka City','Osaka Prefecture','Osaka'];
 const enTerms=['sushi izakaya','sushi restaurant','nigiri sushi','red vinegar sushi rice','omakase sushi','Yuki course','Tsuki course','Hana course','sashimi','tuna millefeuille sushi','crab and egg sushi','hand roll sushi','simmered conger eel','shrimp chili','Japanese omelet','Japanese sake','shochu','dinner','online booking','opening hours','directions'];
